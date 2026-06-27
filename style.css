@@ -1,0 +1,349 @@
+  /* ==========================================
+           1. RESET CSS DASAR (Pembersih Bawaan)
+           ========================================== */
+        
+        /* Tanda bintang (*) artinya aturan ini berlaku untuk SEMUA elemen di website */
+        * {
+            margin: 0;         /* Membuang jarak luar bawaan browser */
+            padding: 0;        /* Membuang jarak dalam bawaan browser */
+            box-sizing: border-box; /* Biar padding tidak merusak ukuran lebar elemen asli */
+        }
+
+        /* Mengatur perilaku halaman web saat di-scroll */
+        html {
+            scroll-behavior: smooth; /* Efek meluncur mulus saat menu navigasi diklik */
+        }
+
+        /* Mengatur tampilan dasar seluruh tubuh website */
+        body {
+            font-family: 'Poppins', sans-serif; /* Mengubah huruf menjadi Poppins */
+            background-color: #0f172a;          /* Warna latar belakang: Biru Gelap (Navy) */
+            color: #f8fafc;                     /* Warna teks: Putih Abu-abu lembut agar nyaman di mata */
+            line-height: 1.6;                   /* Mengatur jarak antar baris kalimat agar enak dibaca */
+        }
+
+        /* Menghapus garis bawah pada semua link/tombol tautan */
+        a {
+            text-decoration: none;
+            color: inherit; /* Warna link mengikuti warna pembungkusnya */
+        }
+
+
+        /* ==========================================
+           2. HEADER & NAVBAR (Menu Navigasi Atas)
+           ========================================== */
+        
+        /* Bagian kepala/menu atas */
+        header {
+            position: fixed; /* Membuat menu tetap melayang di atas saat di-scroll */
+            top: 0;
+            left: 0;
+            width: 100%;           /* Lebar menu penuh dari kiri ke kanan */
+            background-color: #1e293b; /* Warna latar menu: Biru abu-abu gelap */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3); /* Memberi efek bayangan di bawah menu */
+            z-index: 1000;         /* Memastikan menu selalu berada di paling depan/paling atas */
+        }
+
+        /* Kontainer di dalam navbar agar isinya rapi di tengah */
+        .navbar {
+            max-width: 1100px;     /* Batas lebar maksimal konten navbar */
+            margin: 0 auto;        /* Biar posisi navbar pas di tengah-tengah layar */
+            padding: 1.2rem 2rem;  /* Jarak dalam navbar (Atas-Bawah: 19.2px, Kiri-Kanan: 32px) */
+            
+            /* ====== JURUS FLEXBOX ====== */
+            display: flex;               /* Aktifkan Flexbox untuk menata isi navbar */
+            justify-content: space-between ; /* Judul di kiri ujung, menu link di kanan ujung */
+            align-items: center;         /* Membuat logo dan menu sejajar tegak lurus di tengah */
+        }
+
+        /* Logo atau nama kita di sebelah kiri */
+        .logo {
+            font-size: 1.5rem;     /* Ukuran huruf (1.5 x 16px = 24px) */
+            font-weight: 700;      /* Membuat teks menjadi tebal (Bold) */
+            color: #38bdf8;        /* Warna teks: Biru Muda Cerah */
+        }
+
+        /* Daftar menu link di sebelah kanan */
+        .menu-links {
+            /* ====== JURUS FLEXBOX ====== */
+            display: flex;         /* Aktifkan Flexbox agar daftar link berjejer ke samping */
+            gap: 1.5rem;           /* Memberi jarak antar menu link (24px) */
+            list-style: none;      /* Menghilangkan bulatan dot bawaan tag <ul>/<li> */
+        }
+
+        /* Gaya teks masing-masing menu link */
+        .menu-links a {
+            font-size: 1rem;       /* Ukuran huruf standar (16px) */
+            font-weight: 400;
+            transition: color 0.3s ease; /* Efek transisi warna halus saat disentuh mouse */
+        }
+
+        /* Efek ketika mouse diarahkan (hover) ke menu link */
+        .menu-links a:hover {
+            color: #38bdf8;      /* Berubah warna menjadi biru muda saat disentuh */
+        }
+
+
+        /* ==========================================
+           3. GAYA UTAMA BAGIAN HALAMAN (Sections)
+           ========================================== */
+        
+        /* Aturan umum untuk setiap bagian halaman website */
+        section {
+            padding: 6rem 2rem 4rem 2rem; /* Jarak aman atas (untuk navbar melayang), kiri-kanan, bawah */
+            max-width: 1100px;            /* Batas lebar maksimal konten */
+            margin: 0 auto;               /* Membuat bagian halaman selalu berada di tengah */
+            scroll-margin-top: 80px;      /* Jarak aman atas agar judul tidak tertutup navbar saat di-scroll */
+        }
+
+        /* Gaya seragam untuk setiap Judul Bagian (H2) */
+        .section-title {
+            font-size: 2.2rem;     /* Ukuran judul yang cukup besar */
+            font-weight: 700;
+            text-align: center;    /* Judul berada tepat di tengah-tengah */
+            margin-bottom: 3rem;   /* Jarak bawah judul ke konten di bawahnya */
+            color: #38bdf8;        /* Warna judul biru muda cerah */
+        }
+
+
+        /* ==========================================
+           4. HERO SECTION (Halaman Utama / Penyambutan)
+           ========================================== */
+        
+        .hero-container {
+            /* ====== JURUS FLEXBOX ====== */
+            display: flex;         /* Mengatur foto di kiri, tulisan di kanan */
+            flex-direction: row;   /* Arah berjejer ke samping */
+            align-items: center;   /* Sejajar tegak lurus di tengah */
+            justify-content: space-between; /* Memberi ruang seimbang di antaranya */
+            gap: 3rem;             /* Jarak antara kolom teks dan foto */
+            min-height: 70vh;      /* Tinggi minimal 70% dari tinggi layar browser */
+        }
+
+        /* Kolom teks di bagian Hero */
+        .hero-text {
+            flex: 1;               /* Membagi ruang: kolom teks mengambil sisa ruang yang ada */
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;       /* Judul sambutan super besar */
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .hero-text span {
+            color: #38bdf8;        /* Menyorot nama kita dengan warna biru muda */
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #94a3b8;        /* Warna deskripsi agak abu-abu redup */
+            margin-bottom: 2rem;
+        }
+
+        /* Tombol aksi (Call to Action) di bagian Hero */
+        .btn {
+            display: inline-block; /* Agar bisa diberi padding seperti tombol */
+            background-color: #38bdf8; /* Warna tombol biru */
+            color: #0f172a;        /* Warna tulisan di dalam tombol gelap */
+            padding: 0.8rem 2rem;  /* Jarak dalam tombol */
+            border-radius: 50px;   /* Membuat sudut tombol membulat cantik */
+            font-weight: 600;
+            transition: transform 0.2s ease, background-color 0.2s ease; /* Transisi efek */
+        }
+
+        /* Efek saat tombol disentuh mouse */
+        .btn:hover {
+            background-color: #0ea5e9; /* Warna biru tombol berubah sedikit lebih gelap */
+            transform: translateY(-3px); /* Tombol sedikit melompat ke atas */
+        }
+
+        /* Kolom foto di bagian Hero */
+        .hero-image {
+            flex: 1;               /* Membagi ruang seimbang dengan kolom teks */
+            display: flex;
+            justify-content: center; /* Membuat foto berada tepat di tengah kolomnya */
+        }
+
+        /* Gaya untuk bingkai foto profil */
+        .profile-img {
+            width: 280px;          /* Lebar foto */
+            height: 280px;         /* Tinggi foto */
+            border-radius: 50%;    /* Membuat foto berbentuk bulat sempurna */
+            border: 6px solid #38bdf8; /* Lingkaran garis tepi warna biru muda */
+            object-fit: cover;     /* Mencegah gambar gepeng atau rusak bentuk aslinya */
+            box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.3); /* Efek pendaran cahaya biru di belakang foto */
+        }
+
+
+        /* ==========================================
+           5. SKILLS SECTION (Keahlian Saya)
+           ========================================== */
+        
+        /* Kontainer pembungkus kartu-kartu keahlian */
+        .skills-grid {
+            /* ====== JURUS FLEXBOX ====== */
+            display: flex;         /* Mengaktifkan Flexbox */
+            flex-wrap: wrap;       /* SANGAT PENTING: Jika layar sempit, kartu otomatis turun ke bawah */
+            justify-content: center; /* Mengatur semua kartu agar rapi di tengah halaman */
+            gap: 2rem;             /* Jarak antar kartu keahlian (32px) */
+        }
+
+        /* Gaya untuk masing-masing kartu keahlian */
+        .skill-card {
+            background-color: #1e293b; /* Latar kartu biru abu-abu gelap */
+            padding: 2.5rem 2rem;  /* Jarak aman di dalam kartu */
+            border-radius: 12px;   /* Sudut kartu melengkung halus */
+            text-align: center;    /* Teks di dalam kartu berada di tengah */
+            width: 280px;          /* Lebar tetap untuk tiap kartu */
+            border: 1px solid #334155; /* Garis tepi tipis agar kartu terlihat tegas */
+            transition: transform 0.3s ease, border-color 0.3s ease; /* Animasi sentuhan */
+        }
+
+        /* Efek interaktif saat kartu disentuh mouse */
+        .skill-card:hover {
+            transform: translateY(-8px); /* Kartu naik sedikit ke atas */
+            border-color: #38bdf8;      /* Garis tepi berubah warna jadi biru muda */
+        }
+
+        /* Icon sederhana di dalam kartu keahlian */
+        .skill-icon {
+            font-size: 3rem;       /* Menggunakan Emoji dengan ukuran besar */
+            margin-bottom: 1rem;   /* Jarak dari emoji ke judul keahlian */
+        }
+
+        .skill-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: #f8fafc;
+        }
+
+        .skill-card p {
+            font-size: 0.9rem;
+            color: #94a3b8;        /* Teks penjelasan keahlian warna abu-abu tipis */
+        }
+
+
+        /* ==========================================
+           6. CONTACT SECTION (Hubungi Saya)
+           ========================================== */
+        
+        /* Pembungkus area formulir kontak */
+        .contact-container {
+            max-width: 600px;      /* Membatasi agar formulir tidak terlalu lebar */
+            margin: 0 auto;        /* Memposisikan formulir pas di tengah halaman */
+            background-color: #1e293b; /* Warna latar belakang formulir */
+            padding: 3rem;         /* Jarak aman di dalam formulir */
+            border-radius: 16px;   /* Lengkungan sudut yang cantik */
+            border: 1px solid #334155;
+        }
+
+        /* Gaya formulir HTML */
+        .contact-form {
+            /* ====== JURUS FLEXBOX ====== */
+            display: flex;         /* Mengaktifkan Flexbox */
+            flex-direction: column; /* Menyusun kolom isian secara menumpuk dari atas ke bawah */
+            gap: 1.5rem;           /* Jarak antar kolom isian */
+        }
+
+        /* Kelompok label teks dan kotak input */
+        .form-group {
+            /* ====== JURUS FLEXBOX ====== */
+            display: flex;
+            flex-direction: column; /* Menyusun Label di atas, Kotak input di bawahnya */
+            gap: 0.5rem;           /* Jarak tipis antara label dengan kotak input */
+        }
+
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #38bdf8;        /* Warna label biru muda */
+        }
+
+        /* Gaya kotak input (Teks, Email) & Area Pesan (Textarea) */
+        .form-group input, 
+        .form-group textarea {
+            background-color: #0f172a; /* Latar kotak input gelap */
+            border: 2px solid #334155; /* Garis tepi kotak input */
+            padding: 0.8rem 1rem;      /* Jarak ketikan di dalam kotak */
+            border-radius: 8px;        /* Sudut kotak melengkung sedikit */
+            color: #f8fafc;            /* Warna ketikan teks putih */
+            font-family: inherit;      /* Mengikuti jenis huruf Poppins */
+            font-size: 1rem;
+            outline: none;             /* Menghapus garis luar bawaan browser saat diklik */
+            transition: border-color 0.2s ease;
+        }
+
+        /* Efek saat kotak input sedang diklik/aktif mengetik (Focus) */
+        .form-group input:focus, 
+        .form-group textarea:focus {
+            border-color: #38bdf8;     /* Garis tepi berubah biru muda cerah saat mengetik */
+        }
+
+        /* Gaya khusus untuk tombol Kirim Pesan */
+        .btn-submit {
+            background-color: #38bdf8;
+            color: #0f172a;
+            border: none;              /* Menghapus border tombol bawaan */
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;           /* Mengubah kursor mouse jadi ikon telunjuk saat menyentuh tombol */
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #0ea5e9;
+        }
+
+
+        /* ==========================================
+           7. FOOTER (Kaki Halaman / Hak Cipta)
+           ========================================== */
+        
+        footer {
+            background-color: #020617; /* Warna hitam sangat gelap */
+            text-align: center;        /* Teks hak cipta di tengah */
+            padding: 2rem;             /* Jarak dalam footer */
+            margin-top: 5rem;          /* Jarak pemisah dari bagian kontak */
+            font-size: 0.9rem;
+            color: #64748b;            /* Warna teks abu-abu redup */
+            border-top: 1px solid #1e293b;
+        }
+
+
+        /* ==========================================
+           8. RESPONSIVE DESIGN (Media Queries untuk HP)
+           ========================================== */
+        
+        /* Aturan CSS ini HANYA aktif jika ukuran lebar layar HP di bawah 768px */
+        @media (max-width: 768px) {
+            
+            /* Mengubah arah susunan bagian Hero menjadi menumpuk ke bawah */
+            .hero-container {
+                flex-direction: column-reverse; /* Foto di atas, teks di bawahnya saat di HP */
+                text-align: center;             /* Teks rata tengah di HP agar cantik */
+                gap: 2rem;
+            }
+
+            .hero-text h1 {
+                font-size: 2.2rem;     /* Ukuran teks judul sambutan diperkecil agar pas di HP */
+            }
+
+            .profile-img {
+                width: 200px;          /* Ukuran foto diperkecil sedikit agar muat di layar HP */
+                height: 200px;
+            }
+
+            /* Mengubah navigasi navbar di HP agar letaknya di tengah */
+            .navbar {
+                flex-direction: column; /* Nama logo di atas, menu link di bawahnya */
+                gap: 1rem;
+            }
+
+            /* Bagian halaman diberi jarak atas lebih longgar karena navbar menumpuk tinggi */
+            section {
+                padding-top: 8rem;
+            }
+        }

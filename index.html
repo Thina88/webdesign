@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Pribadi Saya</title>
+
+    <!-- Mengambil font 'Poppins' dari Google Fonts agar tampilan teks lebih modern -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Link ke file CSS eksternal untuk styling halaman -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ==========================================
+       BAGIAN 1: MENU NAVIGASI (HEADER)
+       ========================================== -->
+    <header>
+      <div class="navbar">
+        <!-- Nama / Logo Personal -->
+        <a href="#home" class="logo">Thina</a>
+
+        <!-- Daftar Link Navigasi -->
+        <ul class="menu-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ==========================================
+       BAGIAN 2: HALAMAN UTAMA (HERO SECTION)
+       ========================================== -->
+    <section id="home">
+      <div class="hero-container">
+        <!-- Kolom Teks Penyambutan -->
+        <div class="hero-text">
+          <h1>Halo, Saya <span>Thina</span></h1>
+          <p>
+            Saya seorang Web Developer pemula yang bersemangat mempelajari
+            pembuatan website interaktif dan modern. Senang belajar teknologi
+            baru dan berbagi ilmu!
+          </p>
+          <a href="#contact" class="btn">Hubungi Saya</a>
+        </div>
+
+        <!-- Kolom Foto Profil -->
+        <div class="hero-image">
+          <!-- Gambar menggunakan placeholder bawaan, silakan diganti dengan link foto murid masing-masing -->
+          <img
+            src="images.jpeg"
+            alt="Foto Bima"
+            class="profile-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       BAGIAN 3: KEAHLIAN SAYA (SKILLS SECTION)
+       ========================================== -->
+    <section id="skills">
+      <!-- Judul Bagian -->
+      <h2 class="section-title">Keahlian Saya</h2>
+
+      <!-- Barisan Kartu Keahlian (Ditata dengan Flexbox) -->
+      <div class="skills-grid">
+        <!-- Kartu HTML -->
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML5</h3>
+          <p>
+            Mampu membuat kerangka website yang terstruktur dengan rapi
+            menggunakan elemen semantik modern.
+          </p>
+        </div>
+
+        <!-- Kartu CSS -->
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS3</h3>
+          <p>
+            Mampu menghias tampilan website, mewarnai, mengatur font, dan
+            menyusun tata letak menggunakan Flexbox.
+          </p>
+        </div>
+
+        <!-- Kartu Pemula JS -->
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>
+            Sedang mempelajari dasar pemrograman logika untuk membuat website
+            menjadi lebih interaktif.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       BAGIAN 4: HUBUNGI SAYA (CONTACT SECTION)
+       ========================================== -->
+    <section id="contact">
+      <!-- Judul Bagian -->
+      <h2 class="section-title">Hubungi Saya</h2>
+
+      <!-- Formulir Kontak -->
+      <div class="contact-container">
+        <form
+          class="contact-form"
+          action="#"
+          method="POST"
+          onsubmit="event.preventDefault();"
+        >
+          <!-- Input Nama -->
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Masukkan nama Anda..."
+              required
+            />
+          </div>
+
+          <!-- Input Email -->
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Masukkan email Anda..."
+              required
+            />
+          </div>
+
+          <!-- Input Pesan -->
+          <div class="form-group">
+            <label for="message">Pesan Anda</label>
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="Tuliskan pesan Anda di sini..."
+              required
+            ></textarea>
+          </div>
+
+          <!-- Tombol Kirim -->
+          <button type="submit" class="btn-submit">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       BAGIAN 5: KAKI HALAMAN (FOOTER)
+       ========================================== -->
+    <footer>
+      <p>
+        &copy; 2026 Budi Santoso. Dibuat dengan penuh semangat belajar di Kelas
+        Koding.
+      </p>
+    </footer>
+  </body>
+</html>
